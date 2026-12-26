@@ -9,7 +9,7 @@
 using namespace std;
 
 /*
-  - Find the unique (non-repeating) element in an array
+  - Find the unique (using nested loop) element in an array
 
 */
 
